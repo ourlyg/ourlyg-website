@@ -27,7 +27,7 @@
 
 - **URL**：https://www.namepros.com/threads/ourlyg-com-20-year-old-7l-com-live-site-included-699-bin.1406775/
 - **板块**：Marketplace → Domain Names → Fixed Price → **Buy Now: Minimum $500**
-- **标题**：`ourlyg.com - 20-year-old 7L .com, live site included - $699 BIN`
+- **标题**：`ourlyg.com - 20-year-old 6L .com, live site included - $699 BIN`
 - **标价**：**USD 699 一口价（firm）**
 - **发布时间**：2026-12-01
 - **状态**：已上线，在板块列表第 1 位可见（0 回复 / 1 浏览）
@@ -36,7 +36,7 @@
 正文要点（已发布版本）：
 - Domain / Registrar / Renewal date(2027-12-21) / Renewal price / Payment / Price 六项齐全（符合 NamePros Rule 6.1.6、6.2.5）
 - 注册史：2006-12-21，20 年 .com
-- 7 字母 2 音节，读作 "our LYG"，无连字符无数字
+- 6 字母 2 音节，读作 "our LYG"，无连字符无数字
 - 含可交付网站源码（for-sale 落地页 / FAQ / 演示子页）
 - LYG 在多行业为活跃缩写：物流、金融、非营利、教育、生物管线
 - 转移说明：新网提取 EPP/授权码；当前 registrar-locked，托管放款后 24h 内解锁
