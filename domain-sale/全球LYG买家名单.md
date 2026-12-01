@@ -414,7 +414,7 @@ ourlyg.com broker (representing the domain owner)
 
 2. **需求侧核查（诚实结论：论坛此刻无对位需求）**
    - 查 NamePros `Domain Buyer Requests` 板块，用 `budget: $500+/item` 前缀过滤，全站仅 4 条在求购：`.si` 单词×2、`.com` 四字母×2。
-   - **没有一条匹配 7 字母品牌型 .com。** 说明"发个帖就有人抢"不成立，必须靠终端渠道。
+   - **没有一条匹配 6 字母品牌型 .com。** 说明"发个帖就有人抢"不成立，必须靠终端渠道。
 
 3. **第 4 轮外联已发（口径：USD 699 firm，全部附公开挂牌链接供核验）**
    | 对象 | 地址 | 状态 |
@@ -429,7 +429,7 @@ ourlyg.com broker (representing the domain owner)
 
 4. **修掉站点两处真实风险**
    - 线上 `forsale.html` 实际写着 `¥20,000 / ≈$2,800 (negotiable)`，与公开挂牌 $699 矛盾——NamePros 买家点进官网会认定帖子造假或一域两价。已改为单一价 `USD 699 — firm`，并加挂 NamePros 挂牌链接供第三方核验。
-   - 线上页面写 `4 letters`（实为 7 字母）、`pronounceable 4-letter .com`、经纪人名 `dogzi`（应为 `goozi`）——全部已修正并推送到 GitHub Pages。
+   - 线上页面写 `4 letters`（实为 6 字母）、`pronounceable 4-letter .com`、经纪人名 `dogzi`（应为 `goozi`）——全部已修正并推送到 GitHub Pages。
    - `faq.html` 的「低于 ¥10,000 恕不聊」已改为「一口价 USD 699，不接受议价」。
 
 5. **真实状态（不包装）**：**仍是 0 成交、0 报价。** 本轮新增的是"上架 + 5 封针对性外联"，不是成交。收件箱无任何真实回复，最新邮件仍是 NamePros 系统通知。
