@@ -407,7 +407,7 @@ ourlyg.com broker (representing the domain owner)
 **这是 7 周来第一次真正"上架成功"。**
 
 1. **NamePros 挂牌成功（卡了很久的技术阻塞已破）**
-   - 出售帖：https://www.namepros.com/threads/ourlyg-com-20-year-old-7l-com-live-site-included-699-bin.1406775/
+   - 出售帖：https://www.namepros.com/threads/ourlyg-com-20-year-old-6l-com-live-site-included-699-bin.1406775/
    - 自我介绍帖：https://www.namepros.com/threads/broker-working-a-20-year-com-for-a-client.1406776/
    - 两帖均已公开可见（板块列表第 1 位），新号审核已通过。
    - **根因**：Edge 缩放 125% 导致坐标换算差 1.26 倍，所有点击落在目标左下角外。`Ctrl+0` 重置为 100% 后一次成功。细节见《NamePros挂牌记录.md》第四节。
