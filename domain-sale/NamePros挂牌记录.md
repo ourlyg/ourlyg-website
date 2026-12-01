@@ -25,7 +25,7 @@
 
 ### 1. 出售帖（主）
 
-- **URL**：https://www.namepros.com/threads/ourlyg-com-20-year-old-7l-com-live-site-included-699-bin.1406775/
+- **URL**：https://www.namepros.com/threads/ourlyg-com-20-year-old-6l-com-live-site-included-699-bin.1406775/
 - **板块**：Marketplace → Domain Names → Fixed Price → **Buy Now: Minimum $500**
 - **标题**：`ourlyg.com - 20-year-old 6L .com, live site included - $699 BIN`
 - **标价**：**USD 699 一口价（firm）**
