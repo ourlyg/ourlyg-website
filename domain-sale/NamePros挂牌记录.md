@@ -25,13 +25,21 @@
 
 ### 1. 出售帖（主）
 
-- **URL**：https://www.namepros.com/threads/ourlyg-com-20-year-old-6l-com-live-site-included-699-bin.1406775/
+- **URL（当前）**：https://www.namepros.com/threads/ourlyg-com-20-year-old-6l-com-our-lyg-phrase-3-750.1406775/
+  - 旧链接（699 版本，会跳转）：`.../ourlyg-com-20-year-old-6l-com-live-site-included-699-bin.1406775/`
+  - 更早的 7L 版本链接已失效，仅作历史记录
 - **板块**：Marketplace → Domain Names → Fixed Price → **Buy Now: Minimum $500**
-- **标题**：`ourlyg.com - 20-year-old 6L .com, live site included - $699 BIN`
-- **标价**：**USD 699 一口价（firm）**
+- **标题**：`ourlyg.com - 20-year-old 6L .com, "our LYG" phrase - $3,750`
+- **标价**：**USD 3,750 — asking price**（可谈，但默认让幅仅 5% 量级，见台账 §13.2）
 - **发布时间**：2026-12-01
-- **状态**：已上线，在板块列表第 1 位可见（0 回复 / 1 浏览）
+- **状态**：2026-12-01 16:0x 改价后**再次进入版主审核**（"等待批准后才会公开"）。新号每次编辑都会重新审核，属平台机制，非故障。
 - **付款方式**：Escrow.com only，买家承担托管费
+
+**价格变更史**（必须留痕，因为已发出的外联邮件用过旧数字）：
+| 时间 | 标价 | 依据 |
+|---|---|---|
+| 15:2x | USD 699 firm | 二叔选路径①"快速清货"，误用"投资人批发价"概念 |
+| 16:04 后 | **USD 3,750 asking** | 二叔纠正：域名不存在批发价，只有一个报价，谈判守价、让步 5% 量级 |
 
 正文要点（已发布版本）：
 - Domain / Registrar / Renewal date(2027-12-21) / Renewal price / Payment / Price 六项齐全（符合 NamePros Rule 6.1.6、6.2.5）
@@ -75,7 +83,9 @@
 
 ## 五、下一步待办
 
+- [ ] **等版主放行改价后的帖子**（当前"等待批准"）。放行后核实标题与价格在公开页显示正确
+- [ ] **处理已发出的 5 封 $699 外联邮件与 3,750 的价格冲突**：邮件内文写 `USD 699` 并附旧帖链接，对方点进去会看到 3,750。若有回复，须以"挂牌价已调整为 3,750，之前信中的数字作废"更正，不得将错就错成交
 - [ ] 剩余 1 个在售位如何使用（是否上第二帖 / 是否做 $1 起拍拍卖）
 - [ ] 提高曝光：在 NamePros 相关讨论帖互动、建立账号信誉
-- [ ] 向 15 个 LYG 买家名单做降价重申（$699 对比原报价 $4,500 / GBP 9,800）
 - [ ] 每日巡检：帖子浏览数、回复数、站内信（conversations）
+- [ ] 不再使用"批发价 / reseller 价"作为定价依据（见台账 §13.0）
