@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ourlyg.com/</loc><priority>0.9</priority></url>
-  <url><loc>https://ourlyg.com/forsale.html</loc><priority>1.0</priority></url>
-  <url><loc>https://ourlyg.com/demos.html</loc><priority>0.8</priority></url>
-  <url><loc>https://ourlyg.com/demo-lyg-port.html</loc><priority>0.7</priority></url>
-  <url><loc>https://ourlyg.com/demo-lyg-tour.html</loc><priority>0.7</priority></url>
-  <url><loc>https://ourlyg.com/demo-lyg-ftz.html</loc><priority>0.7</priority></url>
-  <url><loc>https://ourlyg.com/demo-brand.html</loc><priority>0.7</priority></url>
-  <url><loc>https://ourlyg.com/faq.html</loc><priority>0.6</priority></url>
+  <url><loc>http://ourlyg.com/</loc><priority>0.9</priority></url>
+  <url><loc>http://ourlyg.com/forsale.html</loc><priority>1.0</priority></url>
+  <url><loc>http://ourlyg.com/demos.html</loc><priority>0.8</priority></url>
+  <url><loc>http://ourlyg.com/demo-lyg-port.html</loc><priority>0.7</priority></url>
+  <url><loc>http://ourlyg.com/demo-lyg-tour.html</loc><priority>0.7</priority></url>
+  <url><loc>http://ourlyg.com/demo-lyg-ftz.html</loc><priority>0.7</priority></url>
+  <url><loc>http://ourlyg.com/demo-brand.html</loc><priority>0.7</priority></url>
+  <url><loc>http://ourlyg.com/faq.html</loc><priority>0.6</priority></url>
 </urlset>
