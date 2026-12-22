@@ -1,0 +1,760 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="我们的理易港知识科普 - 易懂实用的理财知识，覆盖理财入门、基金投资、风险控制等核心主题">
+    <meta name="keywords" content="理财知识,理财科普,投资知识,理财入门,基金投资,风险控制">
+    <title>知识科普 - 我们的理易港</title>
+    <link rel="canonical" href="https://ourlyg.com/knowledge/index.html">
+
+    
+    <meta property="og:url" content="https://ourlyg.com/knowledge/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ourlyg.com/images/og-cover.png">
+    <meta name="twitter:card" content="summary_large_image">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .article-card { border: 1px solid var(--color-border-light); border-radius: 12px; overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; height: 100%; }
+        .article-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(102,126,234,0.15); }
+        .article-cover { height: 160px; display: flex; align-items: center; justify-content: center; font-size: 52px; }
+        .article-body { padding: var(--spacing-5) var(--spacing-6); }
+        .article-tag { display: inline-block; border-radius: 20px; padding: 3px 12px; font-size: 12px; font-weight: 600; margin-bottom: var(--spacing-3); }
+        .article-title { font-size: 17px; font-weight: 700; line-height: 1.4; margin-bottom: var(--spacing-3); color: var(--color-text-primary); }
+        .article-desc { font-size: 14px; color: var(--color-text-secondary); line-height: 1.7; margin-bottom: var(--spacing-4); }
+        .article-meta { font-size: 12px; color: var(--color-text-hint); display: flex; gap: 16px; }
+        .category-btn { border: 1px solid var(--color-border-light); border-radius: 20px; padding: 6px 18px; font-size: 14px; background: white; cursor: pointer; transition: all 0.2s; color: var(--color-text-secondary); }
+        .category-btn:hover, .category-btn.active { background: var(--color-primary); color: white; border-color: var(--color-primary); }
+        .featured-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 16px; padding: var(--spacing-8) var(--spacing-8); color: white; position: relative; overflow: hidden; }
+        .featured-card::after { content: '📚'; font-size: 120px; position: absolute; right: -20px; bottom: -20px; opacity: 0.1; }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <span class="logo-icon">📊</span>理易港
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../daily/index.html">每日研判</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../services/index.html">AI分析服务</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../products/index.html">产品测评</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../tools/index.html">理财工具</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="../knowledge/index.html">知识科普</a></li>
+                    <li class="nav-item ms-2">
+                        <a href="../service-request.html" class="btn btn-primary" style="border-radius:20px; padding:6px 18px; font-size:14px;">立即咨询</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" style="background: var(--color-bg-gray);">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="hero-title">知识科普</h1>
+                    <p class="hero-subtitle">易懂、实用的理财知识。不讲废话，直接告诉你该怎么做。</p>
+                </div>
+                <div class="col-md-4 d-none d-md-block text-end">
+                    <div style="font-size: 14px; color: var(--color-text-hint);">已发布 <strong style="color:var(--color-primary); font-size:18px;">28</strong> 篇文章</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <!-- 精选文章 -->
+            <div class="featured-card mb-5">
+                <div style="max-width: 600px;">
+                    <div style="display:inline-block; background:rgba(255,255,255,0.2); color:white; border-radius:20px; padding:3px 12px; font-size:12px; font-weight:600; margin-bottom: var(--spacing-3);">📌 推荐入门</div>
+                    <h2 style="font-size:26px; font-weight:800; line-height:1.3; color:white; margin-bottom: var(--spacing-3);">普通人理财入门：从零开始的7步行动指南</h2>
+                    <p style="font-size:15px; color:rgba(255,255,255,0.85); margin-bottom: var(--spacing-5);">从记录财务现状到制定资产配置方案，7个具体步骤帮你迈出理财第一步。无需金融知识背景，看完就能行动。</p>
+                    <a href="article-beginner.html" class="btn btn-light" style="font-weight:600;">开始阅读 →</a>
+                </div>
+            </div>
+
+            <!-- 分类筛选 -->
+            <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: var(--spacing-6);">
+                <button class="category-btn active" onclick="filterArticles('all', this)">全部</button>
+                <button class="category-btn" onclick="filterArticles('beginner', this)">理财入门</button>
+                <button class="category-btn" onclick="filterArticles('fund', this)">基金投资</button>
+                <button class="category-btn" onclick="filterArticles('risk', this)">风险控制</button>
+                <button class="category-btn" onclick="filterArticles('planning', this)">理财规划</button>
+                <button class="category-btn" onclick="filterArticles('astock', this)">A股市场</button>
+                <button class="category-btn" onclick="filterArticles('ai', this)">AI分析</button>
+            </div>
+
+            <!-- 文章列表 -->
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4 article-item" data-category="beginner">
+                    <a href="article-beginner.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #667eea22 0%, #764ba222 100%);">📚</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#EDE7F6; color:#7B1FA2;">理财入门</div>
+                                <div class="article-title">普通人理财入门：从零开始的7步行动指南</div>
+                                <div class="article-desc">从记账到资产配置，手把手教你迈出理财第一步。不讲废话，每步都能直接行动。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年1月</span>
+                                    <span>⏱ 约12分钟</span>
+                                    <span>👤 新手必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-fund.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #43e97b22 0%, #38f9d722 100%);">💹</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#E8F5E9; color:#2e7d32;">基金投资</div>
+                                <div class="article-title">基金投资完全指南：从选基到定投的全流程</div>
+                                <div class="article-desc">基金类型详解、选基框架、定投策略、止盈止损……新手入门基金的一篇够了。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年2月</span>
+                                    <span>⏱ 约15分钟</span>
+                                    <span>👤 适合进阶</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-4 article-item" data-category="risk">
+                    <a href="article-risk.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #f093fb22 0%, #f5576c22 100%);">🛡️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#FFEBEE; color:#C62828;">风险控制</div>
+                                <div class="article-title">投资风险控制实用手册：如何不亏大钱</div>
+                                <div class="article-desc">10条风险控制铁则、仓位管理方法、止损策略，以及常见心理陷阱的识别与克服。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约13分钟</span>
+                                    <span>👤 所有投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：如何选基金 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-how-to-pick-fund.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #f093fb22 0%, #f5576c22 100%);">🔍</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#FCE4EC; color:#880E4F;">基金投资</div>
+                                <div class="article-title">如何选基金：6个维度筛选，避开90%的坑</div>
+                                <div class="article-desc">规模、费率、基金经理、最大回撤……6个维度系统筛选基金，附5步实操流程。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约8分钟</span>
+                                    <span>👤 基金必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：个人理财规划 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="planning">
+                    <a href="article-financial-planning.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #4facfe22 0%, #00f2fe22 100%);">🗺️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#E3F2FD; color:#1565C0;">理财规划</div>
+                                <div class="article-title">个人理财规划全攻略：从零搭建你的理财体系</div>
+                                <div class="article-desc">从现金流管理到保险、投资配置，一套完整的理财规划框架，普通人可执行。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 入门必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：国债逆回购 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="beginner">
+                    <a href="article-treasury-repo.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1a237e22 0%, #28359322 100%);">📋</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#E8EAF6; color:#1a237e;">理财工具</div>
+                                <div class="article-title">国债逆回购完全指南：散户最容易忽视的低风险"躺赚"工具</div>
+                                <div class="article-desc">有证券账户却不会用逆回购？GC001操作步骤、节假日前高收益窗口、风险点全解析。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约8分钟</span>
+                                    <span>👤 证券账户必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 已有文章：货币基金vs银行存款 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="beginner">
+                    <a href="article-money-vs-bank.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #43e97b22 0%, #38f9d722 100%);">🏦</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#E8F5E9; color:#2e7d32;">理财入门</div>
+                                <div class="article-title">货币基金 vs 银行存款：把钱存哪里更合算？</div>
+                                <div class="article-desc">两类产品的收益、流动性、风险对比，帮你决定日常闲置资金放哪里最划算。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年2月</span>
+                                    <span>⏱ 约7分钟</span>
+                                    <span>👤 新手必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 已有文章：债券基金 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-bond-fund.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #a18cd122 0%, #fbc2eb22 100%);">📜</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#EDE7F6; color:#6A1B9A;">基金投资</div>
+                                <div class="article-title">债券基金详解：稳健收益背后的逻辑与风险</div>
+                                <div class="article-desc">什么是债券基金？纯债、混合债怎么区分？适合什么样的投资者？一文说清楚。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年2月</span>
+                                    <span>⏱ 约9分钟</span>
+                                    <span>👤 稳健型</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 已有文章：指数基金 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-index-fund.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #ffecd222 0%, #fcb69f22 100%);">📈</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#FFF3E0; color:#E65100;">基金投资</div>
+                                <div class="article-title">指数基金投资全解析：为什么巴菲特推荐指数基金</div>
+                                <div class="article-desc">指数基金的运作原理、主流指数介绍、ETF vs 场外，以及定投策略详解。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年2月</span>
+                                    <span>⏱ 约11分钟</span>
+                                    <span>👤 进阶推荐</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 已有文章：A股分析 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-astock-2026.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #667eea22 0%, #764ba222 100%);">🇨🇳</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#E8EAF6; color:#283593;">A股市场</div>
+                                <div class="article-title">2026年A股市场结构分析：科技、红利、消费三条主线</div>
+                                <div class="article-desc">从宏观环境、政策方向、估值水位三个维度，梳理2026年A股市场结构性机会。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约12分钟</span>
+                                    <span>👤 进阶参考</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：如何用AI分析股票 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="ai">
+                    <a href="article-ai-stock-analysis.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0f0c2922 0%, #302b6322 100%);">🤖</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#ede9fe; color:#5b21b6;">AI分析实战</div>
+                                <div class="article-title">如何用AI分析一只股票？5个维度让你不再靠感觉</div>
+                                <div class="article-desc">技术面、量价、基本面、消息面、综合结论……完整的AI股票分析框架，看完就能用。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约8分钟</span>
+                                    <span>👤 股票投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：MACD指标 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-macd-guide.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0f172a22 0%, #1e3a5f22 100%);">📉</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1e40af;">技术分析</div>
+                                <div class="article-title">MACD指标怎么看？散户最容易犯的3个错误</div>
+                                <div class="article-desc">金叉死叉、背离、零轴……全面解析MACD的正确用法，避开最常见的三个使用误区。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 股票投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：K线图入门 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-candlestick-basics.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1a1a2e22 0%, #0f346022 100%);">🕯️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1e40af;">技术分析</div>
+                                <div class="article-title">K线图基础入门：20分钟看懂技术分析</div>
+                                <div class="article-desc">阳线阴线、上下影线、锤子线、吞没形态……从零开始看懂K线，不再靠猜。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 股市新手</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：持仓诊断 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-position-diagnosis.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1a1a2e22 0%, #f59e0b22 100%);">🩺</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#fef3c7; color:#92400e;">持仓管理</div>
+                                <div class="article-title">持仓诊断：如何判断股票还值不值得继续持仓</div>
+                                <div class="article-desc">套牢了怎么办？补仓还是止损？四步诊断框架，帮你把情绪剥离，回到理性判断。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 正在纠结的投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：量价关系 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-volume-price.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0a192f22 0%, #17375e22 100%);">📊</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1e40af;">技术分析</div>
+                                <div class="article-title">量价关系怎么看？成交量配合价格的3种信号</div>
+                                <div class="article-desc">量价齐升、缩量滞涨、放量破位……学会这3种核心信号，避开80%的追高陷阱。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 有基础的投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：PE/PB估值 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-pe-pb-valuation.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #16213e22 0%, #0f346022 100%);">📐</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#e0f2fe; color:#075985;">基本面分析</div>
+                                <div class="article-title">PE/PB估值怎么用？判断股票贵不贵的方法</div>
+                                <div class="article-desc">市盈率低就便宜？PB小于1就可以买？一文读懂估值指标的正确用法和常见误区。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约12分钟</span>
+                                    <span>👤 基本面入门者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：散户投资错误 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-investor-mistakes.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1a0a0022 0%, #7c2d1222 100%);">🚨</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#fee2e2; color:#991b1b;">投资心理</div>
+                                <div class="article-title">A股散户最常犯的10个投资错误</div>
+                                <div class="article-desc">追涨杀跌、不设止损、满仓操作……每一条都是真金白银的教训，看完少走10年弯路。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约15分钟</span>
+                                    <span>👤 所有投资者</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：均线系统 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-moving-average.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0a192f22 0%, #1e3a5f22 100%);">📉</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1e40af;">技术分析</div>
+                                <div class="article-title">均线系统入门：MA5/MA10/MA20/MA60各管什么</div>
+                                <div class="article-desc">多头排列、金叉死叉、均线支撑……一文掌握最实用的趋势判断工具，从此不再乱看线。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约12分钟</span>
+                                    <span>👤 入门至中级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：止损方法 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-stop-loss.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1a053322 0%, #7c2d1222 100%);">🛡️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#fee2e2; color:#991b1b;">风险管理</div>
+                                <div class="article-title">股票止损线怎么设？3种主流止损方法详解</div>
+                                <div class="article-desc">百分比止损、技术位止损、ATR止损三种方法对比，附实战原则，保住本金才能继续打。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 所有投资者必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：大盘指数 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-market-index.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0f202722 0%, #2c536422 100%);">🌐</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#e0f2fe; color:#075985;">市场分析</div>
+                                <div class="article-title">大盘指数怎么看？上证指数和沪深300的区别</div>
+                                <div class="article-desc">上证/沪深300/创业板指各代表什么，如何判断牛熊，为什么大盘涨你的股票反而跌？</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约10分钟</span>
+                                    <span>👤 入门级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：散户选股方法 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-stock-picking.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #06402522 0%, #15803d22 100%);">🎯</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dcfce7; color:#15803d;">选股方法</div>
+                                <div class="article-title">散户选股方法：行业→龙头→时机的三步框架</div>
+                                <div class="article-desc">为什么选股不能随便买？先定行业赛道，再选龙头公司，最后等合适时机入场——系统化选股告别碰运气。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约15分钟</span>
+                                    <span>👤 入门至中级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：K线形态 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-candlestick.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1e1b4b22 0%, #31287122 100%);">🕯️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#f5f3ff; color:#6d28d9;">技术分析</div>
+                                <div class="article-title">K线基础：5种最常见K线形态图解与实战含义</div>
+                                <div class="article-desc">锤子线、十字星、吞没形态、晨星暮星……每种形态背后都是多空博弈的真实信号，看懂才能不被图形骗。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约12分钟</span>
+                                    <span>👤 入门级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：MACD指标 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-macd.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #0c144522 0%, #1e3a8a22 100%);">📉</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1d4ed8;">技术分析</div>
+                                <div class="article-title">MACD指标怎么看？金叉死叉和背离信号全解析</div>
+                                <div class="article-desc">不只是金叉买死叉卖——真正会用MACD的人在看背离信号。顶背离底背离、零轴位置，附完整实战三步法。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约15分钟</span>
+                                    <span>👤 入门至中级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：仓位管理 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-position-management.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1e293b22 0%, #33415522 100%);">⚖️</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#f1f5f9; color:#475569;">资金管理</div>
+                                <div class="article-title">仓位管理怎么做？不同资金量的持仓策略</div>
+                                <div class="article-desc">1万、10万、100万资金分别该怎么配？金字塔建仓和分批止盈的核心原则，保住本金才能持续盈利。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约18分钟</span>
+                                    <span>👤 所有投资者必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：基金定投 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-fund-dca.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1c191722 0%, #29252422 100%);">🔁</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#fffbeb; color:#b45309;">基金投资</div>
+                                <div class="article-title">基金定投怎么做？自动化投资的正确方式</div>
+                                <div class="article-desc">选什么基金、定投多少金额、多久买一次、什么时候止盈……新手入门到定投全流程，附2026年指数基金推荐。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约15分钟</span>
+                                    <span>👤 理财入门</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：PE/PB估值 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-pe-pb-valuation.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #14532d22 0%, #16653422 100%);">📊</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dcfce7; color:#15803d;">基本面分析</div>
+                                <div class="article-title">PE/PB估值怎么用？判断股票贵不贵的简单方法</div>
+                                <div class="article-desc">市盈率多少算便宜？市净率怎么配合使用？历史百分位法判断估值高低，四象限快速定性，附主要指数估值参考表。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约16分钟</span>
+                                    <span>👤 入门至中级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：量价关系 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-volume-price.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #1e3a5f22 0%, #1e40af22 100%);">📶</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#dbeafe; color:#1d4ed8;">技术分析</div>
+                                <div class="article-title">量价关系怎么看？成交量配合价格的3种核心信号</div>
+                                <div class="article-desc">量价齐升、缩量上涨、放量下跌、顶底背离——4种量价组合对应4种操作策略，读懂成交量才能看穿主力意图。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约14分钟</span>
+                                    <span>👤 入门至中级</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：债券基金避坑 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="fund">
+                    <a href="article-bond-fund-guide.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #667eea22 0%, #764ba222 100%);">💜</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#d4edda; color:#28a745;">基金投资</div>
+                                <div class="article-title">债券基金避坑指南：久期、信用评级和利率风险</div>
+                                <div class="article-desc">掌握久期、信用评级、杠杆倍数三个维度，避开债基最常见的3种踩坑。理解利率与债基收益的反向关系。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约18分钟</span>
+                                    <span>👤 保本投资者必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- 新文章：ROE指标 -->
+                <div class="col-md-6 col-lg-4 article-item" data-category="astock">
+                    <a href="article-roe-guide.html" style="text-decoration:none;">
+                        <div class="article-card">
+                            <div class="article-cover" style="background: linear-gradient(135deg, #2ecc7122 0%, #27ae6022 100%);">📊</div>
+                            <div class="article-body">
+                                <div class="article-tag" style="background:#d4edda; color:#28a745;">基本面分析</div>
+                                <div class="article-title">ROE是什么？为什么巴菲特最看重这个指标</div>
+                                <div class="article-desc">掌握一个指标看穿上市公司盈利能力。杜邦分析、3个陷阱、行业对标、估值应用一文全解。</div>
+                                <div class="article-meta">
+                                    <span>📅 2026年3月</span>
+                                    <span>⏱ 约20分钟</span>
+                                    <span>👤 价值投资者必读</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- 更多内容预告 -->
+            <div style="margin-top: var(--spacing-12);">
+                <h3 style="font-size:22px; font-weight:600; margin-bottom: var(--spacing-6); color: var(--color-text-secondary);">即将上线</h3>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card" style="opacity:0.55; pointer-events:none;">
+                            <div class="card-body" style="padding: var(--spacing-5);">
+                                <div style="font-size:28px; margin-bottom: var(--spacing-2);">📊</div>
+                                <h5 style="font-weight:600; font-size:15px;">股票基本面分析入门</h5>
+                                <p style="font-size:13px; color:var(--color-text-hint); margin:0;">PE/PB/ROE等核心指标解读</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card" style="opacity:0.55; pointer-events:none;">
+                            <div class="card-body" style="padding: var(--spacing-5);">
+                                <div style="font-size:28px; margin-bottom: var(--spacing-2);">🏠</div>
+                                <h5 style="font-weight:600; font-size:15px;">买房还是租房？</h5>
+                                <p style="font-size:13px; color:var(--color-text-hint); margin:0;">理财视角下的置业决策分析</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card" style="opacity:0.55; pointer-events:none;">
+                            <div class="card-body" style="padding: var(--spacing-5);">
+                                <div style="font-size:28px; margin-bottom: var(--spacing-2);">🔒</div>
+                                <h5 style="font-weight:600; font-size:15px;">保险选购实操指南</h5>
+                                <p style="font-size:13px; color:var(--color-text-hint); margin:0;">重疾险、医疗险、意外险如何配置</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card" style="opacity:0.55; pointer-events:none;">
+                            <div class="card-body" style="padding: var(--spacing-5);">
+                                <div style="font-size:28px; margin-bottom: var(--spacing-2);">🌏</div>
+                                <h5 style="font-weight:600; font-size:15px;">美港股投资入门</h5>
+                                <p style="font-size:13px; color:var(--color-text-hint); margin:0;">如何投资海外市场，分散A股风险</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="footer-brand">💰 我们的理易港</div>
+                    <p class="footer-desc">专注于理财产品评测和理财知识普及，帮助每个人做出更明智的财务决策。</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p style="color: var(--color-text-hint); font-size: 13px; margin-top: var(--spacing-4);">© 2025 我们的理易港. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    
+    <!-- ===== 合规免责声明 ===== -->
+    <div style="background:#0d0d1a; border-top:1px solid rgba(255,255,255,0.06); padding:18px 0; margin-top:0;">
+        <div class="container">
+            <p style="font-size:12px; color:rgba(255,255,255,0.35); line-height:1.8; margin:0; text-align:center;">
+                ⚠️ <strong style="color:rgba(255,255,255,0.5);">重要免责声明：</strong>
+                本网站所有内容（包括但不限于文章、报告、分析、数据）均基于公开信息整理，<strong style="color:rgba(255,255,255,0.5);">仅供参考，不构成任何投资建议或财经信息整理服务</strong>。
+                市场有风险，投资须谨慎。历史表现不代表未来收益，任何分析均存在不确定性。
+                投资者应根据自身财务状况、风险承受能力及投资目标，独立作出投资判断，并承担相应风险。
+                如需专业投资建议，请咨询具有合法资质的持牌金融机构或金融顾问。
+                本平台不对任何因参考本网站内容而产生的投资损失承担责任。
+            </p>
+        </div>
+    </div>
+    <!-- ===== /合规免责声明 ===== -->
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function filterArticles(category, btn) {
+            document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.article-item').forEach(item => {
+                item.style.display = (category === 'all' || item.dataset.category === category) ? '' : 'none';
+            });
+        }
+    </script>
+    <!-- 移动端底部Tab导航 -->
+    <nav class="mobile-bottom-nav">
+        <a href="../index.html">
+            <span class="tab-icon">🏠</span>
+            <span class="tab-label">首页</span>
+        </a>
+        <a href="../services/index.html">
+            <span class="tab-icon">🤖</span>
+            <span class="tab-label">AI服务</span>
+        </a>
+        <a href="../products/index.html">
+            <span class="tab-icon">📋</span>
+            <span class="tab-label">测评</span>
+        </a>
+        <a href="../tools/index.html">
+            <span class="tab-icon">🧮</span>
+            <span class="tab-label">工具</span>
+        </a>
+        <a href="../knowledge/index.html">
+            <span class="tab-icon">📚</span>
+            <span class="tab-label">知识</span>
+        </a>
+    </nav>
+</body>
+</html>
